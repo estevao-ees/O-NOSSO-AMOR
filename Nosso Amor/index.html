@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O NOSSO AMOR 💘 </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="aura-luz aura-1"></div>
+    <div class="aura-luz aura-2"></div>
+    <div class="aura-luz aura-3"></div>
+    <div class="aura-luz aura-4"></div>
+    <div class="brilhos-fundo" aria-hidden="true"></div>
+
+    <div id="chuva-romantica" aria-hidden="true"></div>
+
+    <!-- ETAPA 1: CORAÇÃO CARREGANDO ANTES DA SENHA -->
+    <div id="tela-carregamento" class="tela-carregamento">
+        <div class="caixa-carregamento">
+            <div class="coracao-loader-wrap">
+                <svg class="coracao-svg" viewBox="0 0 120 110" aria-hidden="true">
+                    <defs>
+                        <clipPath id="clip-coracao">
+                            <path d="M60 100 C60 100 10 66 10 34 C10 17 23 6 38 6 C48 6 56 12 60 20 C64 12 72 6 82 6 C97 6 110 17 110 34 C110 66 60 100 60 100 Z"></path>
+                        </clipPath>
+                    </defs>
+                    <path class="coracao-borda" d="M60 100 C60 100 10 66 10 34 C10 17 23 6 38 6 C48 6 56 12 60 20 C64 12 72 6 82 6 C97 6 110 17 110 34 C110 66 60 100 60 100 Z"></path>
+                    <g clip-path="url(#clip-coracao)">
+                        <rect id="coracao-preenchimento" x="0" y="110" width="120" height="110" fill="url(#grad-coracao)"></rect>
+                    </g>
+                    <defs>
+                        <linearGradient id="grad-coracao" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#ff758f"></stop>
+                            <stop offset="100%" stop-color="#c90426"></stop>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <p class="texto-carregando">CARREGANDO NOSSO AMOR... <span id="porcentagem-carga">0%</span></p>
+            <div class="barra-carga">
+                <div id="barra-carga-progresso" class="barra-carga-progresso"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ETAPA 2: BOAS-VINDAS COM FARELOS FORMANDO LETRA POR LETRA -->
+    <div id="tela-boas-vindas" class="tela-boas-vindas escondido">
+        <div class="caixa-boas-vindas">
+            <span class="boas-vindas-detalhe">• 💘 •</span>
+            <h1 id="titulo-boas-vindas" class="titulo-boas-vindas" aria-label="SEJA BEM-VINDA MEU AMOR"></h1>
+            <p class="subtitulo-boas-vindas">Preparei cada detalhe com todo o meu coração para você...</p>
+            <div class="boas-vindas-detalhe">• 🌹 •</div>
+        </div>
+    </div>
+
+    <!-- ETAPA 3: TELA DE BLOQUEIO COM SENHA DE 6 DÍGITOS (280526) -->
+    <div id="tela-senha" class="tela-bloqueio escondido">
+        <div class="caixa-senha animar-flutuar">
+            <div class="coracao-pulso">💘</div>
+            <span class="selo-exclusivo">🌹 Cofre do Nosso Amor 💘</span>
+            <h1>Digite nossa senha</h1>
+            <p>Insira os <strong>6 dígitos</strong> secretos para abrir este presente feito para você:</p>
+
+            <div class="pin-grupo" id="pin-grupo">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Primeiro dígito">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Segundo dígito">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Terceiro dígito">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Quarto dígito">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Quinto dígito">
+                <input type="password" class="pin-box" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="Sexto dígito">
+            </div>
+
+            <button type="button" id="btn-desbloquear" class="btn-romantico">
+                <span>Abrir Nosso Mundo</span>
+                <span>💘</span>
+            </button>
+
+            <p id="msg-erro" class="msg-erro"></p>
+            <p class="dica-senha">Feito especialmente para você, MIRELA 💘🌹</p>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL DO SITE -->
+    <main id="conteudo-principal" class="escondido">
+
+        <header class="hero">
+            <div class="badge-amor animar-entrada">🌹 ∞ Nossa História de Amor ∞ 🌹</div>
+            <h1 class="titulo-principal animar-entrada">Eu te amo muito, meu amor 💘</h1>
+            <p id="frase-digitada" class="frase-maquina"></p>
+            <div class="divisor-coracoes animar-entrada">
+                <span>💘</span> <span>🌹</span> <span>💖</span> <span>🥂</span> <span>💞</span> <span>🌹</span> <span>💘</span>
+            </div>
+        </header>
+
+        <!-- MOTIVOS / DETALHES ROMÂNTICOS -->
+        <section class="motivos-section">
+            <h2 class="titulo-secao animar-entrada">Pequenos Detalhes Que Amo em Você 🌹</h2>
+            <div class="grid-motivos">
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">💘</span>
+                    <h3>Seu Olhar</h3>
+                    <p>Quando você me olha, o mundo inteiro fica em silêncio e tudo faz sentido com uma paz que eu nunca tinha experimentado antes.</p>
+                </div>
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">😍</span>
+                    <h3>Seu Sorriso</h3>
+                    <p>É o detalhe mais bonito que ilumina qualquer dia cinza, acalma o meu coração e faz tudo parecer possível ao seu lado.</p>
+                </div>
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">🤗</span>
+                    <h3>Seu Abraço</h3>
+                    <p>É o meu lugar favorito no universo inteiro, onde o tempo desacelera e eu sinto que estou exatamente onde deveria estar.</p>
+                </div>
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">💌</span>
+                    <h3>Nossa Conexão</h3>
+                    <p>Cada conversa, cada risada espontânea, cada cuidado e cada plano juntos tornam a vida mais doce e cheia de sentido.</p>
+                </div>
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">🌹</span>
+                    <h3>Seu Jeito Único</h3>
+                    <p>A forma como você se importa, encanta e transforma coisas simples em memórias inesquecíveis conquista o meu coração todos os dias.</p>
+                </div>
+                <div class="card-motivo animar-entrada">
+                    <span class="emoji-destaque">🥂</span>
+                    <h3>Nosso Futuro</h3>
+                    <p>A certeza de ter você por perto me faz sonhar mais alto e querer construir uma história linda, leve e duradoura.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA COM 5 FOTOS -->
+        <section class="galeria-section">
+            <h2 class="titulo-secao animar-entrada">5 Momentos Que Guardarei Para Sempre 💖</h2>
+            <p class="instrucao-foto animar-entrada">Toque ou clique em qualquer foto para ampliar 💘🌹</p>
+
+            <div class="galeria-5-fotos">
+                <article class="polaroid entrar-esquerda" data-foto="Foto 4.jpeg" data-legenda="O nosso primeiro capítulo inesquecível 💘🌹">
+                    <div class="fita-adesiva"></div>
+                    <div class="foto-quadro">
+                        <img src="Foto 4.jpeg" alt="Nossa Foto 1">
+                    </div>
+                    <p class="legenda-foto">01 • O início de tudo 💘</p>
+                </article>
+
+                <article class="polaroid entrar-direita" data-foto="Foto 5.jpeg" data-legenda="Seu sorriso é o meu ponto de paz 😍💖">
+                    <div class="fita-adesiva"></div>
+                    <div class="foto-quadro">
+                        <img src="Foto 5.jpeg" alt="Nossa Foto 2">
+                    </div>
+                    <p class="legenda-foto">02 • Meu sorriso favorito 😍</p>
+                </article>
+
+                <article class="polaroid entrar-esquerda" data-foto="Foto 2.jpeg" data-legenda="Cada segundo ao seu lado é puro encanto 💖💘">
+                    <div class="fita-adesiva"></div>
+                    <div class="foto-quadro">
+                        <img src="Foto 2.jpeg" alt="Nossa Foto 3">
+                    </div>
+                    <p class="legenda-foto">03 • Puro encanto 💖</p>
+                </article>
+
+                <article class="polaroid entrar-direita" data-foto="Foto 3.jpeg" data-legenda="Cumplicidade, carinho e amor verdadeiro 🌹🥂">
+                    <div class="fita-adesiva"></div>
+                    <div class="foto-quadro">
+                        <img src="Foto 3.jpeg" alt="Nossa Foto 4">
+                    </div>
+                    <p class="legenda-foto">04 • Nosso momento 🌹</p>
+                </article>
+
+                <article class="polaroid entrar-esquerda" data-foto="Foto 1.jpeg" data-legenda="Que venham infinitas outras histórias juntos 💞🌹">
+                    <div class="fita-adesiva"></div>
+                    <div class="foto-quadro">
+                        <img src="Foto 1.jpeg" alt="Nossa Foto 5">
+                    </div>
+                    <p class="legenda-foto">05 • Para a vida inteira 💞</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CARTA ROMÂNTICA COM TEXTO LONGO -->
+        <section class="carta-section">
+            <div class="envelope-card animar-entrada">
+                <span class="coracao-flutuante">💌🌹</span>
+                <h2 class="titulo-carta">Para Você, Meu Amor</h2>
+                <div class="texto-carta texto-longo">
+                    <p>
+                        Meu amor, eu criei este espaço porque às vezes as palavras soltas no meio da correria do dia a dia não parecem grandes o bastante para mostrar tudo o que você significa para mim. Desde que você entrou na minha vida, tudo ganhou outra cor, outro ritmo e um brilho que eu nunca tinha sentido antes. Você virou o meu pensamento mais bonito ao acordar, a minha paz nos dias difíceis e a minha maior alegria quando tudo está dando certo.
+                    </p>
+                    <p>
+                        Eu amo o jeito como você me olha, como você sorri sem nem perceber, como você fala das coisas que gosta e como consegue transformar qualquer momento simples em algo extraordinário. Não importa se estamos conversando por horas, rindo de bobagens, enfrentando desafios ou apenas ficando em silêncio um ao lado do outro: ter você comigo faz com que qualquer lugar vire o meu lugar favorito no mundo.
+                    </p>
+                    <p>
+                        Eu também agradeço todos os dias a Deus por ter colocado você no meu caminho e por permitir que o nosso amor floresça sob o cuidado Dele. Peço sempre que Deus abençoe nossas escolhas, guarde os nossos passos, renove a nossa fé e mantenha o nosso relacionamento firme, leve e cheio de paz em cada estação das nossas vidas.
+                    </p>
+                    <p>
+                        Obrigado por cada gesto de carinho, por cada paciência, por cada abraço apertado que parece curar tudo e por caminhar ao meu lado com tanta verdade. Prometo continuar cuidando do seu coração, valorizando cada detalhe nosso, celebrando cada conquista sua e escolhendo você todos os dias, com a mesma intensidade e ainda mais amor a cada nova etapa que construirmos juntos.
+                    </p>
+                    <p>
+                        Que a gente continue colecionando viagens, horas de conversas, risadas sinceras, sonhos realizados e milhares de momentos que ainda nem aconteceram, mas que eu já mal posso esperar para viver ao seu lado. Você não é apenas alguém que eu amo: você é a minha escolha e o presente mais bonito que a vida me deu.
+                    </p>
+                </div>
+
+                <button type="button" id="btn-carta-secreta" class="btn-romantico">
+                    <span>Ler a Parte Mais Especial</span>
+                    <span>🌹💘</span>
+                </button>
+
+                <div id="carta-secreta" class="carta-secreta escondido">
+                    <p class="destaque-ouro">
+                        "Eu te amo muito, meu amor. Obrigado por existir, por ser quem você é e por caminhar comigo.
+                        Você é o meu grande amor, hoje, amanhã e sempre." 🌹💖
+                    </p>
+                    <span class="assinatura">Com todo o meu coração, ESTEVÃO 💘</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Feito com amor • ESTEVÃO • Para sempre nós dois 🌹💘</p>
+        </footer>
+
+    </main>
+
+    <!-- MODAL PARA AMPLIAR FOTO -->
+    <div id="modal-foto" class="modal-foto escondido" role="dialog" aria-modal="true">
+        <div class="modal-conteudo">
+            <button type="button" id="fechar-modal" class="btn-fechar" aria-label="Fechar foto">✕</button>
+            <img id="img-ampliada" src="" alt="Foto ampliada">
+            <p id="legenda-ampliada"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
